@@ -1,0 +1,157 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.header h1 { margin: 0; font-size: 1.6rem; color: #333; }
+.user-meta { text-align: right; font-size: 0.95rem; }
+
+.nav-buttons {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+/* 3. Button Styles */
+.nav-buttons a, .btn-back {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-summary, .btn-back { color: #007bff; background: #f0f7ff; border: 1px solid #cce5ff; }
+.btn-summary:hover, .btn-back:hover { background: #007bff; color: white; }
+
+.btn-logout { color: #d9534f; background: #fff5f5; border: 1px solid #f8d7da; }
+.btn-logout:hover { background: #d9534f; color: white; }
+
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: 0.3s;
+}
+.btn-submit:hover { background-color: #0056b3; }
+
+/* 4. Criteria Card  */
+.criteria-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.criteria-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f8f9fa;
+}
+
+.criteria-flex { display: flex; align-items: center; justify-content: space-between; }
+.criteria-item { flex: 1; text-align: center; }
+.criteria-item p { margin: 5px 0 0; color: #666; line-height: 1.4; font-size: 0.85rem; }
+.divider { width: 1px; background: #eee; margin: 0 30px; height: 50px; }
+
+/* 5. Tables & Badges  */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 15px; border-bottom: 1px solid #eee; text-align: center; }
+th { background-color: #fcfcfc; color: #555; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+tr:hover { background-color: #fafafa; }
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 1px solid;
+    display: inline-block;
+}
+
+.status-true { background-color: #e5f9e5; color: #28a745; border-color: #28a745; }
+.status-fake { background-color: #ffe5e5; color: #d9534f; border-color: #d9534f; }
+.status-panic { background-color: #fff3cd; color: #856404; border-color: #856404; }
+.status-normal { background-color: #f8f9fa; color: #6c757d; border-color: #d6d8db; }
+
+/* 6. Detail Page Specifics */
+.content-box {
+    margin-top: 20px;
+    border-left: 5px solid #007bff;
+    padding: 15px 20px;
+    background-color: #f0f7ff;
+    border-radius: 0 8px 8px 0;
+    font-size: 1.1rem;
+}
+
+.meta-info {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: #fdfdfd;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+}
+
+.report-form {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid #ffebeb;
+    background: #fffafa;
+    border-radius: 12px;
+}
+
+.alert {
+    color: #856404;
+    background-color: #fff3cd;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ffeeba;
+    font-weight: bold;
+    text-align: center;
+}
+
+.admin-panel {
+    margin-top: 30px;
+    padding: 25px;
+    border: 2px solid #007bff;
+    background: #f0f7ff;
+    border-radius: 12px;
+}
